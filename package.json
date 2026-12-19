@@ -1,0 +1,22 @@
+{
+  "name": "windows12-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows 12 Concept Desktop OS — Tauri v2 + React + TypeScript + Vite + Python monorepo",
+  "workspaces": [
+    "packages/@os-core/*",
+    "apps/windows-12"
+  ],
+  "scripts": {
+    "dev:win12": "npm run dev --workspace=apps/windows-12",
+    "tauri:win12": "npm run tauri --workspace=apps/windows-12",
+    "build:win12": "npm run build --workspace=apps/windows-12",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vite": "^7.0.4",
+    "@vitejs/plugin-react": "^4.5.0",
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}

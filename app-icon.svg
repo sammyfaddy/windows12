@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    
+    <clipPath id="squircleClip">
+      <rect x="76" y="76" width="872" height="872" rx="210" />
+    </clipPath>
+
+    
+    <clipPath id="innerPaneClip">
+      <rect x="132" y="132" width="760" height="760" rx="164" />
+    </clipPath>
+
+    
+    <filter id="dropShadow" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur stdDeviation="15" />
+    </filter>
+
+    <filter id="orbBlurLg" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur stdDeviation="92" />
+    </filter>
+
+    <filter id="orbBlurMd" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur stdDeviation="68" />
+    </filter>
+
+    <filter id="glyphShadow" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+
+    
+    <linearGradient id="baseGlass" x1="120" y1="76" x2="904" y2="948" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2C63" stop-opacity="0.96" />
+      <stop offset="48%" stop-color="#0B1E47" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#141840" stop-opacity="0.97" />
+    </linearGradient>
+
+    
+    <linearGradient id="innerSlabFill" x1="132" y1="132" x2="892" y2="892" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20" />
+      <stop offset="42%" stop-color="#BAE6FD" stop-opacity="0.06" />
+      <stop offset="78%" stop-color="#818CF8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.16" />
+    </linearGradient>
+
+    
+    <linearGradient id="innerSlabRim" x1="132" y1="132" x2="892" y2="892" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.46" />
+      <stop offset="45%" stop-color="#7DD3FC" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.34" />
+    </linearGradient>
+
+    
+    <linearGradient id="topSheen" x1="512" y1="76" x2="512" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="diagRefract" x1="110" y1="180" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="outerRim" x1="90" y1="90" x2="934" y2="934" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82" />
+      <stop offset="28%" stop-color="#7DD3FC" stop-opacity="0.52" />
+      <stop offset="60%" stop-color="#3B82F6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.62" />
+    </linearGradient>
+
+    
+    <linearGradient id="glyphFill" x1="512" y1="292" x2="512" y2="732" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.99" />
+      <stop offset="54%" stop-color="#F0F9FF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.88" />
+    </linearGradient>
+
+    
+    <linearGradient id="glyphRim" x1="256" y1="292" x2="769" y2="732" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.72" />
+    </linearGradient>
+
+    
+    <linearGradient id="paneFacet" x1="240" y1="240" x2="784" y2="784" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="76" y="90" width="872" height="872" rx="210" fill="#020817" fill-opacity="0.42" filter="url(#dropShadow)" />
+
+  
+  <g clip-path="url(#squircleClip)">
+    <rect x="76" y="76" width="872" height="872" fill="url(#baseGlass)" />
+
+    
+    <circle cx="255" cy="235" r="285" fill="#38BDF8" fill-opacity="0.56" filter="url(#orbBlurLg)" />
+    <circle cx="755" cy="435" r="300" fill="#3B82F6" fill-opacity="0.52" filter="url(#orbBlurLg)" />
+    <circle cx="695" cy="775" r="290" fill="#8B5CF6" fill-opacity="0.50" filter="url(#orbBlurLg)" />
+    <circle cx="265" cy="785" r="215" fill="#22D3EE" fill-opacity="0.30" filter="url(#orbBlurMd)" />
+
+    
+    <polygon points="76,76 620,76 210,948 76,948" fill="url(#diagRefract)" />
+
+    
+    <g fill="url(#paneFacet)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="2">
+      <rect x="236" y="236" width="262" height="262" rx="34" />
+      <rect x="526" y="236" width="262" height="262" rx="34" />
+      <rect x="236" y="526" width="262" height="262" rx="34" />
+      <rect x="526" y="526" width="262" height="262" rx="34" />
+    </g>
+
+    
+    <path d="M 76 76 H 948 V 336 C 780 468, 360 452, 76 276 Z" fill="url(#topSheen)" />
+  </g>
+
+  
+  <rect x="132" y="132" width="760" height="760" rx="164" fill="url(#innerSlabFill)" stroke="url(#innerSlabRim)" stroke-width="3" />
+
+  
+  <rect x="76" y="76" width="872" height="872" rx="210" stroke="#0A1428" stroke-opacity="0.50" stroke-width="4" />
+  <rect x="79" y="79" width="866" height="866" rx="207" stroke="url(#outerRim)" stroke-width="6" />
+
+  
+  <g fill="#030A1E" fill-opacity="0.52" filter="url(#glyphShadow)" transform="translate(0, 16)">
+    
+    <path transform="translate(17, 0)" d="M 388 292 Q 408 292 408 312 L 408 712 Q 408 732 388 732 L 340 732 Q 320 732 320 712 L 320 382 L 302 395 Q 293 402 287 393 L 259 354 Q 252 345 262 338 L 322 296 Q 328 292 335 292 Z" />
+    
+    <path transform="translate(475, 292)" d="M 148 0 A 142 142 0 0 1 290 142 A 142 142 0 0 1 260 230 L 162 356 L 278 356 Q 294 356 294 372 L 294 424 Q 294 440 278 440 L 22 440 Q 6 440 6 424 L 6 418 L 194 178 A 58 58 0 0 0 206 142 A 58 58 0 0 0 90 142 L 90 146 Q 90 158 78 158 L 18 158 Q 6 158 6 146 L 6 142 A 142 142 0 0 1 148 0 Z" />
+  </g>
+
+  
+  <g fill="url(#glyphFill)" stroke="url(#glyphRim)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path transform="translate(17, 0)" d="M 388 292
+         Q 408 292 408 312
+         L 408 712
+         Q 408 732 388 732
+         L 340 732
+         Q 320 732 320 712
+         L 320 382
+         L 302 395
+         Q 293 402 287 393
+         L 259 354
+         Q 252 345 262 338
+         L 322 296
+         Q 328 292 335 292 Z" />
+    
+    <path transform="translate(475, 292)" d="M 148 0
+         A 142 142 0 0 1 290 142
+         A 142 142 0 0 1 260 230
+         L 162 356
+         L 278 356
+         Q 294 356 294 372
+         L 294 424
+         Q 294 440 278 440
+         L 22 440
+         Q 6 440 6 424
+         L 6 418
+         L 194 178
+         A 58 58 0 0 0 206 142
+         A 58 58 0 0 0 90 142
+         L 90 146
+         Q 90 158 78 158
+         L 18 158
+         Q 6 158 6 146
+         L 6 142
+         A 142 142 0 0 1 148 0 Z" />
+  </g>
+</svg>

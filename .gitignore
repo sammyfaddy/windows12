@@ -1,0 +1,28 @@
+# Dependencies & package caches
+node_modules/
+.npm/
+
+# Build outputs & compiled binaries
+dist/
+apps/dist/
+apps/windows-12/dist/
+apps/windows-12/src-tauri/target/
+apps/src-tauri/
+*.msi
+*.exe
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local HTML prototypes, internal notes & batch launchers
+/windows_12_concept_desktop_os.html
+/index.html
+/implementation.md
+/*.bat
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
