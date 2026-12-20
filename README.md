@@ -12,7 +12,7 @@
 
 ---
 
-## Features    
+## Features:
 
 - **Boot & Glass Lock Screen:** Animated Windows 12 boot sequence, frosted glass clock & sign-in cards, instant PIN unlock, and PBKDF2-HMAC-SHA256 password support.
 - **Window Manager & Aero Snap:** Smooth dragging, multi-edge resizing, maximize/minimize, snap popup, and drag-to-edge Aero Snap (`left`, `right`, `maximize`).
