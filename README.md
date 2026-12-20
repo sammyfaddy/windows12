@@ -12,7 +12,7 @@
 
 ---
 
-## Features
+## Features    
 
 - **Boot & Glass Lock Screen:** Animated Windows 12 boot sequence, frosted glass clock & sign-in cards, instant PIN unlock, and PBKDF2-HMAC-SHA256 password support.
 - **Window Manager & Aero Snap:** Smooth dragging, multi-edge resizing, maximize/minimize, snap popup, and drag-to-edge Aero Snap (`left`, `right`, `maximize`).
@@ -22,7 +22,7 @@
   - **Browser** — Multi-tab browser with bookmarks, history, and external link launch.
   - **Photos** — Image viewer supporting local image uploads and virtual gallery items with zoom.
   - **Paint** — Drawing canvas that saves PNG sketches directly to `Pictures/`.
-  - **Explorer** — File Creation and Folder Creation.
+  - **Explorer** — File creation and Folder creation.
   - **Notepad** — Text editor with Open/Save/Download `.txt`, word wrap, font zoom, and live bottom status bar (`Lines • Words • Chars`, `Ln, Col`).
   - **Calculator** — Safe expression parser with calculation history.
   - **Terminal** — Interactive command prompt with virtual filesystem commands.
