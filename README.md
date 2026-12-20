@@ -22,6 +22,7 @@
   - **Browser** — Multi-tab browser with bookmarks, history, and external link launch.
   - **Photos** — Image viewer supporting local image uploads and virtual gallery items with zoom.
   - **Paint** — Drawing canvas that saves PNG sketches directly to `Pictures/`.
+  - **Explorer** — File Creation and Folder Creation.
   - **Notepad** — Text editor with Open/Save/Download `.txt`, word wrap, font zoom, and live bottom status bar (`Lines • Words • Chars`, `Ln, Col`).
   - **Calculator** — Safe expression parser with calculation history.
   - **Terminal** — Interactive command prompt with virtual filesystem commands.
